@@ -40,7 +40,7 @@ export function LandingLoader() {
 
             <div className="space-y-2 text-center">
               <h2 className="text-xl font-extrabold tracking-tight text-white uppercase">
-                Apex Bank
+                FirstCBU Bank
               </h2>
               <div className="flex items-center gap-2 text-xs text-slate-400 font-mono tracking-wider">
                 <Lock size={12} className="text-[#8B5CF6]" />

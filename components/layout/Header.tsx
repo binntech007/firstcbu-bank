@@ -14,7 +14,7 @@ export function Header({ userName }: HeaderProps) {
         <div className="h-8 w-8 rounded-lg bg-[#8B5CF6] flex items-center justify-center font-bold text-white">
           A
         </div>
-        <span className="font-bold text-lg text-white">Apex Vault</span>
+        <span className="font-bold text-lg text-white">FirstCBU Vault</span>
       </div>
 
       {/* Status & Live Clock */}
