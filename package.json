@@ -12,6 +12,7 @@
     "@auth/drizzle-adapter": "^1.11.3",
     "@hookform/resolvers": "^7.0.22",
     "@neondatabase/serverless": "^1.2.2",
+    "@otplib/preset-default": "^12.0.1",
     "@otplib/v12-adapter": "^13.6.0",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
